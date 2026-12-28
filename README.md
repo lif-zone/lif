@@ -1,7 +1,6 @@
 LIF - Liberty, Independence, Freedom
 ====================================
-https://lif.zone
-join@lif.zone
+https://lif.net
 
 ## What is LIF?
 LIF - a technology that provides eternal life to users' declarations, while encouraging trust in the declarations. This in turn creates a Public Read Write Internet, which in turn creates the Public Computer. The network will be implemented by P2P and cryptography technology. The code will be developed by the LIF community in an open source project.
@@ -108,7 +107,9 @@ of the network, how it will work and the API. We plan to come up with initial PO
 
 ## Get involved
 
-We are just starting up, and you are invited to join@lif.zone
+We are just starting up, and you are invited to fork
+[https://github.com/lif-zone/lif-kernel](https://github.com/lif-zone/lif-kernel)
+modify, and submit PRs.
 
 ## Installation
 
