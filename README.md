@@ -1,6 +1,5 @@
-LIF - Liberty, Independence, Freedom
-====================================
-https://lif.net
+[LIF](https://lif.net) - Liberty, Independence, Freedom
+=======================================================
 
 ## What is LIF?
 LIF - a technology that provides eternal life to users' declarations, while encouraging trust in the declarations. This in turn creates a Public Read Write Internet, which in turn creates the Public Computer. The network will be implemented by P2P and cryptography technology. The code will be developed by the LIF community in an open source project.
