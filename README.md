@@ -3,32 +3,32 @@
 
 ## Start Using LIF
 
-- [LIF Home](https://lif.net)\
-  [lif-kernel GitHub](https://github.com/lif-zone/lif-kernel)
+- [LIF Home](https://lif.net)
+  ([GitHub lif-kernel](https://github.com/lif-zone/lif-kernel))
 
-- [Desktop](https://os.lif.net)\
-  [lif-os GitHub](https://github.com/lif-zone/lif-os)
+- [Desktop](https://os.lif.net)
+  ([GitHub lif-os](https://github.com/lif-zone/lif-os))
 
-- [Open a LIF Wallet](https://wallet.lif.net)\
-  [lif-wallet GitHub](https://github.com/lif-zone/lif-wallet)
+- [Open a LIF Wallet](https://wallet.lif.net)
+  ([GitHub lif-wallet](https://github.com/lif-zone/lif-wallet))
 
-- [Mine LIF coins](https://wallet.lif.net/mine)\
-  [lif-wallet GitHub](https://github.com/lif-zone/lif-wallet)
+- [Mine LIF coins](https://wallet.lif.net/mine)
+  ([GitHub lif-wallet](https://github.com/lif-zone/lif-wallet))
 
-- [Run a Lifcoin Fullnode in the browser](https://fullnode.lif.net)\
-  [lif-coin GitHub](https://github.com/lif-zone/lif-coin)
+- [Run a Lifcoin Fullnode in the browser](https://fullnode.lif.net)
+  ([GitHub lif-coin](https://github.com/lif-zone/lif-coin))
 
-- Run a Lifcoin Fullnode from the command line with `npx lif-coin`\
-  [lif-coin GitHub](https://github.com/lif-zone/lif-coin)
+- Run a Lifcoin Fullnode from the command line with `npx lif-coin`
+  ([GitHub lif-coin](https://github.com/lif-zone/lif-coin))
 
-- [Register a domain name](https://whois.lif.net)\
-  [lif-whois GitHub](https://github.com/lif-zone/lif-whois)
+- [Register a domain name](https://whois.lif.net)
+  ([GitHub lif-whois](https://github.com/lif-zone/lif-whois))
 
-- [Office apps](https://puter.lif.net)\
-  [puter GitHub](https://github.com/lif-zone/puter) | [puter-apps GitHub](https://github.com/lif-zone/puter-apps)
+- [Office apps](https://puter.lif.net)
+  ([GitHub puter](https://github.com/lif-zone/puter) | [GitHub puter-apps](https://github.com/lif-zone/puter-apps))
 
-- Run `npx lif-gateway` and [open LIF locally](http://localhost:3000)\
-  [lif-kernel GitHub](https://github.com/lif-zone/lif-kernel)
+- Run `npx lif-gateway` and open `http://localhost:3000` in your browser.
+  ([GitHub lif-kernel](https://github.com/lif-zone/lif-kernel))
 
 ## What is LIF?
 LIF - a technology that provides eternal life to users' declarations, while encouraging trust in the declarations. This in turn creates a Public Read Write Internet, which in turn creates the Public Computer. The network will be implemented by P2P and cryptography technology. The code will be developed by the LIF community in an open source project.
