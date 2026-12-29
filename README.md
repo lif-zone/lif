@@ -18,7 +18,7 @@
 - [Run a Lifcoin Fullnode in the browser](https://fullnode.lif.net)
   ([GitHub lif-coin](https://github.com/lif-zone/lif-coin))
 
-- Run a Lifcoin Fullnode from the command line with `npx lif-coin`
+- Run a Lifcoin Fullnode with nodejs: `npx lif-coin`
   ([GitHub lif-coin](https://github.com/lif-zone/lif-coin))
 
 - [Register a domain name](https://whois.lif.net)
@@ -27,7 +27,7 @@
 - [Office apps](https://puter.lif.net)
   ([GitHub puter](https://github.com/lif-zone/puter) | [GitHub puter-apps](https://github.com/lif-zone/puter-apps))
 
-- Run `npx lif-gateway` and open `http://localhost:3000` in your browser.
+- Run your own gateway: `npx lif-gateway` and open `http://localhost:3000` in your browser.
   ([GitHub lif-kernel](https://github.com/lif-zone/lif-kernel))
 
 ## What is LIF?
