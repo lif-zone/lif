@@ -15,10 +15,10 @@
 - [Mine LIF coins](https://wallet.lif.net/mine)
   ([GitHub lif-wallet](https://github.com/lif-zone/lif-wallet))
 
-- [Run a Lifcoin Fullnode in the browser](https://fullnode.lif.net)
+- [Run a Lifcoin Blockchain Fullnode in the browser](https://fullnode.lif.net)
   ([GitHub lif-coin](https://github.com/lif-zone/lif-coin))
 
-- Run a Lifcoin Fullnode with nodejs: `npx lif-coin`
+- Run a Lifcoin Blockchain Fullnode with nodejs: `npx lif-coin`
   ([GitHub lif-coin](https://github.com/lif-zone/lif-coin))
 
 - [Register a domain name](https://whois.lif.net)
