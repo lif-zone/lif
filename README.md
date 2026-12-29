@@ -1,6 +1,35 @@
 [LIF](https://lif.net) - Liberty, Independence, Freedom
 =======================================================
 
+## Start Using LIF
+
+- [LIF Home](https://lif.net)\
+  [lif-kernel GitHub](https://github.com/lif-zone/lif-kernel)
+
+- [Desktop](https://os.lif.net)\
+  [lif-os GitHub](https://github.com/lif-zone/lif-os)
+
+- [Open a LIF Wallet](https://wallet.lif.net)\
+  [lif-wallet GitHub](https://github.com/lif-zone/lif-wallet)
+
+- [Mine LIF coins](https://wallet.lif.net/mine)\
+  [lif-wallet GitHub](https://github.com/lif-zone/lif-wallet)
+
+- [Run a Lifcoin Fullnode in the browser](https://fullnode.lif.net)\
+  [lif-coin GitHub](https://github.com/lif-zone/lif-coin)
+
+- Run a Lifcoin Fullnode from the command line with `npx lif-coin`\
+  [lif-coin GitHub](https://github.com/lif-zone/lif-coin)
+
+- [Register a domain name](https://whois.lif.net)\
+  [lif-whois GitHub](https://github.com/lif-zone/lif-whois)
+
+- [Office apps](https://puter.lif.net)\
+  [puter GitHub](https://github.com/lif-zone/puter) | [puter-apps GitHub](https://github.com/lif-zone/puter-apps)
+
+- Run `npx lif-gateway` and [open LIF locally](http://localhost:3000)\
+  [lif-kernel GitHub](https://github.com/lif-zone/lif-kernel)
+
 ## What is LIF?
 LIF - a technology that provides eternal life to users' declarations, while encouraging trust in the declarations. This in turn creates a Public Read Write Internet, which in turn creates the Public Computer. The network will be implemented by P2P and cryptography technology. The code will be developed by the LIF community in an open source project.
 
@@ -91,112 +120,5 @@ In computer communication networks, peer-to-peer network (Peer to Peer or P2P fo
 Colleagues make available to other network participants some of their resources, such as processing power, disk storage, or network bandwidth, without the need for central coordination by servers or stable hosts. In return, they gain access to their files on other users' computers.
 
 The network functions in a decentralized manner, without the need for mediation or dependence on any major factor. Fellows are participants with equal rights and equal abilities in implementation.
-
-### Target supported browsers
-- Android chrome
-- IOS Safari
-- OSX Safari
-- Windows Chrome
-- Windows Edge
-
-## Current state of LIF
-
-LIF is at the **VERY** early stage of conception. We are just starting up. We are still defining the main parts
-of the network, how it will work and the API. We plan to come up with initial POC in a few weeks.
-
-## Get involved
-
-We are just starting up, and you are invited to fork
-[https://github.com/lif-zone/lif-kernel](https://github.com/lif-zone/lif-kernel)
-modify, and submit PRs.
-
-## Installation
-
-These instructions will get you a copy of the project up and running on your local machine for development and testing purposes. See deployment for notes on how to deploy the project on a live system.
-
-### Prerequisites
-
-Install docker-compose and docker:
-
-```
-// install docker
-curl -fsSL https://get.docker.com -o get-docker.sh
-sudo sh get-docker.sh
-sudo usermod -aG docker $USER
-
-// re-login to your user and verify you can run docker command without sudo
-sudo systemctl restart docker
-docker run hello-world
-
-// install docker-compose
-sudo curl -L "https://github.com/docker/compose/releases/download/1.28.4/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
-sudo chmod +x /usr/local/bin/docker-compose
-```
-
-### Running DB server
-
-```
-$ docker-compose up -d server_dev
-```
-### Instal dependencies
-```
-$ npm install
-```
-
-The DB server will be running at [http://localhost:3101](http://localhost:3101).
-And will use local mongo container. Verify it works via a simple client script:
-
-```
-$ node pkg/example_client.js
-```
-
-You should see output like:
-
-
-```
-NOTICE: publish_passport: success
-NOTICE: validate_passport: success
-```
-
-Useful docker commands:
-
-```
-docker-compose restart server_dev
-docker-compose logs --tail=100 --follow server_dev
-```
-
-For production mode add ".server.env" file with "MONGO_URI" variable defined.
-To start production server on 80 port run:
-```
-$ docker-compose up -d server
-```
-
-### Running website
-
-```
-$ docker-compose up -d www_dev
-```
-The site will be running at [http://localhost:3100](http://localhost:3100).
-
-## Testing
-```
-$ npm test
-```
-
-## Development Process
-
-SOON...
-
-## Learn how LIF works
-
-SOON...
-
-## API
-
-SOON...
-
-## FAQ
-
-SOON...
 
 
