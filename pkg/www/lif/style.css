@@ -1,0 +1,27 @@
+@import "tailwindcss";
+@import "../styles/globals.css";
+
+/* The theme and video aspect ratio from the Next.js Tailwind config. */
+@theme {
+    --font-body: Muli, sans-serif;
+    --color-lif-gray: #f3f3f3;
+    --color-lif-main: #1f2348;
+    --color-lif-blue: #0582ca;
+    --color-lif-blue-darkened: #0071c3;
+    --color-lif-gray-bg: #e4e4e7;
+    --color-lif-gray-bg-darkened: #d9d9de;
+}
+
+.video {
+    position: relative;
+    aspect-ratio: 16 / 9;
+}
+.video > * {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+.lif-blue-bg img[src="/img/github2.svg"] {
+    filter: brightness(0) invert(1);
+}

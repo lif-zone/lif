@@ -1,6 +1,44 @@
 {
   "name": "lif_peer",
   "version": "0.1.0",
+  "lif": {
+    "webapp": "./pkg/www/lif/main.jsx",
+    "web_exports": {
+      "./*": "./pkg/www/public/*"
+    },
+    "transform": {
+      "./pkg/www/**/*.js": {"type": "jsx"}
+    },
+    "dependencies": {
+      "i18next": "19.9.1",
+      "react-i18next": "11.8.8",
+      "tailwindcss": "4.3.5"
+    },
+    "overrides": {
+      "next/head": "./pkg/www/lif/head.js",
+      "next/link": "./pkg/www/lif/router.js",
+      "next/router": "./pkg/www/lif/router.js",
+      "next-i18next": "./pkg/www/lif/i18n.js",
+      "next-i18next/serverSideTranslations": "./pkg/www/lif/i18n.js"
+    },
+    "patches": {
+      "./": {
+        "./pkg/www/components/layout.js": {
+          "replace_line": {
+            "import Github from '../public/img/github.svg';": "const Github = props=><img src='/img/github.svg' {...props}/>;"
+          }
+        },
+        "./pkg/www/components/common.js": {
+          "replace_line": {
+            "import Icon_arrow from '../public/img/icon_arrow.svg';": "const Icon_arrow = props=><img src='/img/icon_arrow.svg' {...props}/>;",
+            "import Github2 from '../public/img/github2.svg';": "const Github2 = props=><img src='/img/github2.svg' {...props}/>;",
+            "{contact_us && <div>": "{contact_us && <div id='contact_us'>",
+            "<Contact_us t={t}/>": ""
+          }
+        }
+      }
+    }
+  },
   "scripts": {
     "start:server": "pm2 start pkg/server/server.js --no-daemon",
     "start:www_dev": "next dev pkg/www/ --port=3100",
@@ -45,12 +83,17 @@
   "devDependencies": {
     "eslint-plugin-react": "7.22.0",
     "autoprefixer": "^10.2.4",
-    "postcss": "^8.2.6",
+    "postcss": "8.5.35",
     "postcss-preset-env": "^6.7.0",
     "tailwindcss": "^2.0.3",
     "tailwindcss-rtl": "^0.7.3",
     "babel-eslint": "10.1.0",
     "eslint": "7.22.0",
     "mocha": "8.3.2"
+  },
+  "overrides": {
+    "next": {
+      "postcss": "$postcss"
+    }
   }
 }
