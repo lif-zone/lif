@@ -1,7 +1,7 @@
 import React from 'react';
 import ReactDOM from 'react-dom';
 import {App_wrapper} from '../utils/context.js';
-import {locale, pathname} from './router.js';
+import {locale, pathname, redirect} from './router.js';
 import './style.css';
 
 // The original Next.js pages use JSX without importing React.
@@ -13,7 +13,10 @@ if (page=='dna' || page.startsWith('dna/')){
     globalThis.jquery__WEBPACK_IMPORTED_MODULE_1__ = (await import('jquery')).default;
 }
 let root = document.body.appendChild(document.createElement('div'));
-if (/^(index|about|team|use-cases|dna(\/[a-z_]+)*)$/.test(page)){
+let destination = redirect(location.pathname);
+if (destination)
+    location.replace(destination);
+else if (/^(index|about|team|use-cases|dna(\/[a-z_]+)*)$/.test(page)){
     let {default: Page, getStaticProps} = await import('../pages/'+page+'.js');
     let {props} = await getStaticProps({locale});
     ReactDOM.render(<App_wrapper><Page {...props}/></App_wrapper>, root);
